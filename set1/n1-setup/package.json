@@ -1,0 +1,26 @@
+{
+  "name": "set1",
+  "version": "1.0.0",
+  "description": "ELEC 3 N1 Node.js Setup",
+  "keywords": [
+    "nodejs",
+    "elec3"
+  ],
+  "license": "ISC",
+  "author": "Jay-R Ramos Cadorna",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "lodash": "^4.18.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+}
+}

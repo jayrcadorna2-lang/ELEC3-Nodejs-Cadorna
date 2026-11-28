@@ -1,0 +1,12 @@
+
+{
+  "name": "n3-file-manager",
+  "version": "1.0.0",
+  "description": "ELEC 3 N3 File Manager using fs and path",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "Jay-R Ramos Cadorna",
+  "license": "ISC"
+}
