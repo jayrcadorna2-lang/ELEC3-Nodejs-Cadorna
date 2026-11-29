@@ -1,3 +1,9 @@
+/*
+ * Full Name: Jay-R Cadorna
+ * Section: IV-BSIT-A
+ * Activity Code: N1 - Project Setup and Package Management
+ * Date: November 28, 2026
+ */
 
 const fs = require("fs");
 const path = require("path");
